@@ -83,26 +83,41 @@
 **Alias for git commit**	        `git config --global alias.ci commit`
 Reference	GitHub: gitignore examples
 
-1.7 GIT BRANCH
-Name	Comment
-List all remote git branches	git ls-remote --heads origin
-Delete local branch	git branch -d <branch_name>
-Delete remote branch	git push origin --delete <branch_name>
+# 1.7 GIT BRANCH
 
-1.8 GIT TAG
-Name	Comment
-Git list all tags	git ls-remote --tags
-Git Fetch all tags	git fetch --tags; git checkout tags/<tag_name>
-Git delete local tag	git tag -d <tag_name>
-Git delete remote tag	git push --delete origin <tag_name>
+## Name	Comment
 
-1.9 GIT SUBMODULE
-Name	Comment
-Git add a repo to current repo	git submodule add <git_repo_url>
-Update submodule	git submodule update
+**List all remote git branches**	`git ls-remote --heads origin`
+
+**Delete local branch**	                `git branch -d <branch_name>`
+
+**Delete remote branch**	        `git push origin --delete <branch_name>`
+
+# 1.8 GIT TAG
+
+## Name	Comment
+
+**Git list all tags**	`git ls-remote --tags`
+
+**Git Fetch all tags**	`git fetch --tags; git checkout tags/<tag_name>`
+
+**Git delete local tag**	`git tag -d <tag_name>`
+
+**Git delete remote tag**	`git push --delete origin <tag_name>`
+
+# 1.9 GIT SUBMODULE
+
+## Name	Comment
+**Git add a repo to current repo**	`git submodule add <git_repo_url>`
+
+**Update submodule**	`git submodule update`
 
 1.10 GITHUB
+
 Name	Comment
+
 Github Shortcut	Link: Using keyboard shortcuts
+
 Generate TOC	gh-md-toc
+
 Reference	link: generate link for code block, link: git clone wiki repo
