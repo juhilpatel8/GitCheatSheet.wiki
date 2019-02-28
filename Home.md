@@ -1,14 +1,14 @@
 # 1.1 GIT ADVANCED
 ## Name	Comment
 
-**Git squash to make history clean**	git rebase -i HEAD~4; git push origin <branch-name> --force link
+**Git squash to make history clean**	`git rebase -i HEAD~4; git push origin <branch-name> --force link`
 
-**Find git branch by commit hash**	git name-rev ${commit_hash}, or https://${git_repo_link}/commit/${commit_hash}
+**Find git branch by commit hash**	`git name-rev ${commit_hash}, or https://${git_repo_link}/commit/${commit_hash}`
 
-**List all remote git branches**	git ls-remote --heads origin
+**List all remote git branches**	`git ls-remote --heads origin`
 
-**Git clone repo with another ssh key**	ssh-agent bash -c ‘ssh-add yourkey; git clone 
-git@github.com:user/project.git’
+**Git clone repo with another ssh key**	`ssh-agent bash -c ‘ssh-add yourkey; git clone `
+`git@github.com:user/project.git’`
 
 # 1.2 GIT COMMIT
 ## Name	Comment
